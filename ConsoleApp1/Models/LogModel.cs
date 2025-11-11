@@ -1,4 +1,5 @@
-﻿using System;
+﻿using LogApp.Enums;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -13,10 +14,13 @@ namespace LogApp.Models
 
         public DateTime LogDate { get; set; }
 
-        public LogModel(string message, DateTime logDate)
+        public LogTypeEnum LogType { get; set; }
+
+        public LogModel(string message, DateTime logDate, LogTypeEnum logType)
         {
             Message = message;
             LogDate = logDate;
+            LogType = logType;
         }
 
     }
